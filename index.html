@@ -9,6 +9,10 @@
 <meta property="og:type" content="website" />
 <meta property="og:title" content="도도아빠의 일상 · 4살·7살 아빠의 실전 육아 노트" />
 <meta property="og:description" content="직접 사보고 가본 것만 담은 육아템·장난감·나들이 큐레이션" />
+<meta property="og:image" content="https://kkzon86-code.github.io/dodo-papa-daily/images/dodo-kids.jpg" />
+<meta property="og:image:width" content="900" />
+<meta property="og:image:height" content="1200" />
+<meta property="og:image:alt" content="교실에서 파란 공을 든 7살 형아와 양이 있는 목장의 4살 동생 그림" />
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧸</text></svg>" />
 <style>
   /* ============================================================
@@ -119,9 +123,24 @@
   .btn-ghost:hover{box-shadow:inset 0 0 0 1px #E2CFBE,var(--shadow-md);transform:translateY(-1px)}
   .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px;max-width:900px}
 
-  /* 아빠 메모 카드 (히어로 오른쪽) */
+  /* 히어로 대표 사진 (오른쪽) — 사진은 잘리지 않게 3:4 비율 그대로 */
   .hero-visual{display:flex;justify-content:center;align-items:center;padding:10px 0}
+  .hero-photo{
+    position:relative;width:min(100%,430px);margin:0;padding:10px;background:#fff;
+    border-radius:26px;border:1px solid #F4E4D4;box-shadow:var(--shadow-lg);transform:rotate(-1.2deg);
+  }
+  .hero-photo img{
+    width:100%;height:auto;display:block;border-radius:18px;background:var(--cream-2);
+    aspect-ratio:1086/1448;object-fit:cover;object-position:center top;
+  }
+  .photo-tag{
+    position:absolute;top:-13px;left:-10px;z-index:2;transform:rotate(-5deg);
+    display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;
+    background:#FFC24B;color:#4A3413;font-size:12px;font-weight:800;letter-spacing:-.01em;
+    box-shadow:0 6px 14px -8px rgba(120,80,40,.7),inset 0 0 0 1px rgba(255,255,255,.5);
+  }
   .note-stack{position:relative;width:min(100%,372px)}
+  .hero-copy .note-stack{width:min(100%,340px);margin-top:38px}
   .note-back{
     position:absolute;inset:14px -12px -16px 14px;background:linear-gradient(150deg,#FFE7D2,#FFDCC0);
     border-radius:20px;transform:rotate(3.2deg);border:1px solid #F3D6BE;
@@ -306,8 +325,10 @@
   @media (max-width:1000px){
     .grid{grid-template-columns:repeat(2,1fr)}
     .facts{max-width:100%}
-    .hero-grid{grid-template-columns:1fr;gap:36px}
-    .hero-visual{display:none}
+    .hero-grid{grid-template-columns:1fr;gap:34px}
+    .hero-visual{padding:0}
+    .hero-photo{width:min(100%,420px);transform:rotate(-1deg)}
+    .hero-copy .note-stack{display:none}
   }
   @media (max-width:760px){
     .wrap{width:min(100% - 28px,var(--max))}
@@ -375,10 +396,8 @@
           <a class="btn btn-primary" href="#curation">이번 주 추천 보기 →</a>
           <a class="btn btn-ghost" href="#principles">어떻게 고르나요?</a>
         </div>
-      </div>
 
-      <!-- 히어로 오른쪽 메모 카드: 내용은 자유롭게 바꾸세요 -->
-      <aside class="hero-visual" aria-label="아빠의 이번 주 메모">
+        <!-- 아빠의 이번 주 메모: 내용은 자유롭게 바꾸세요 -->
         <div class="note-stack">
           <div class="note-back" aria-hidden="true"></div>
           <div class="note-card">
@@ -392,6 +411,18 @@
             <div class="note-foot"><span>2026. 11. 26 기준</span><span class="sign">— 4살·7살 아빠</span></div>
           </div>
         </div>
+      </div>
+
+      <!-- 히어로 오른쪽 대표 사진: 아이들 일러스트 (images/dodo-kids.jpg) -->
+      <aside class="hero-visual" aria-label="도도 형제 대표 사진">
+        <figure class="hero-photo">
+          <span class="photo-tag" aria-hidden="true"><span aria-hidden="true">🐻</span> 7살 형아 · 4살 동생</span>
+          <img src="images/dodo-kids.jpg"
+               srcset="images/dodo-kids-640.jpg 640w, images/dodo-kids.jpg 900w"
+               sizes="(max-width:1000px) 88vw, 430px"
+               width="1086" height="1448" fetchpriority="high"
+               alt="교실에서 파란 공을 든 7살 형아와, 양이 있는 목장에서 밀짚모자를 쓴 4살 동생을 그린 그림" />
+        </figure>
       </aside>
     </div>
 

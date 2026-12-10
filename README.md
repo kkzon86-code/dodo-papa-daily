@@ -4,7 +4,7 @@
 빌드 도구 없이 `index.html` 하나로 열리고, 그대로 GitHub Pages·Netlify에 올릴 수 있습니다.
 
 - 미리보기 이미지: `../downloads/site-preview.png` (데스크톱+모바일 합본)
-- 파일: `index.html` (사이트 전부) · `README.md` (이 문서)
+- 파일: `index.html` (사이트 전부) · `images/dodo-kids.jpg` (히어로 대표 사진, 900×1200) · `images/dodo-kids-640.jpg` (모바일용 640×853) · `README.md` (이 문서)
 - `test_site.py`, `site_shots.py`, `make_preview.py` 는 검증·캡처용 개발 파일이라 **배포할 때는 안 올려도 됩니다.**
   (이 작업환경에서 다시 렌더링할 때는 `LD_LIBRARY_PATH=/workspace/syslibs/root/usr/lib/x86_64-linux-gnu python test_site.py` 처럼 실행합니다.)
 
@@ -78,11 +78,11 @@
 - 실제 아이 사진·상품 사진으로 교체 (지금은 이모지 썸네일)
 - 주말 나들이만 모은 페이지, 7살 보드게임 모음처럼 **주제별 페이지** 추가
 - 방문자 분석: Google Analytics 또는 네이버 애널리틱스 코드 삽입
-- 카카오톡 공유 미리보기용 `og:image` 추가 (대표 이미지 1200×630)
+- 카카오톡 공유 미리보기용 `og:image` 1200×630 버전 만들기 (지금은 히어로 사진 900×1200을 그대로 씁니다)
 
-## 6. 동작 검증 결과 (2026-11-26)
+## 6. 동작 검증 결과 (2026-11-26 / 2026-12-10 갱신)
 
-Chromium 실제 렌더링으로 26개 항목을 확인했습니다 (`test_site.py`).
+Chromium 실제 렌더링으로 35개 항목을 확인했습니다 (`test_site.py`, 2026-12-10 대표 사진 점검 9개 포함).
 
 - 카드 6개 렌더, 카테고리 개수(전체 6 / 장난감 2 / 나들이 2 / 육아템 2) 자동 표시
 - 카테고리·연령·검색 **조합** 필터, 결과 개수 표시, 0건일 때 빈 상태 + 초기화
