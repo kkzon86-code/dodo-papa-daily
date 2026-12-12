@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>도도아빠의 일상 · 4살·7살 아빠의 실전 육아 노트</title>
+<title>도도형제 · 4살·7살 형제 아빠의 실전 육아 노트</title>
 <meta name="description" content="4살·7살 두 아들을 키우는 아빠가 직접 사보고 가본 장난감, 경기권 나들이, 육아템만 골라 담은 큐레이션. 광고보다 우리 집 후기가 먼저입니다." />
 <meta name="theme-color" content="#FFF8F1" />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="도도아빠의 일상 · 4살·7살 아빠의 실전 육아 노트" />
+<meta property="og:title" content="도도형제 · 4살·7살 형제 아빠의 실전 육아 노트" />
 <meta property="og:description" content="직접 사보고 가본 것만 담은 육아템·장난감·나들이 큐레이션" />
 <meta property="og:image" content="https://kkzon86-code.github.io/dodo-papa-daily/images/dodo-kids.jpg" />
 <meta property="og:image:width" content="900" />
@@ -16,7 +16,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧸</text></svg>" />
 <style>
   /* ============================================================
-     도도아빠의 일상 — 시안 v1 (단일 파일 / 외부 의존성 없음)
+     도도형제 — 시안 v2 (단일 파일 / 외부 의존성 없음)
      색·글꼴·카드 내용은 아래 :root 와 ITEMS 배열에서 한 번에 바꿀 수 있습니다.
      ============================================================ */
   :root{
@@ -321,6 +321,51 @@
   }
   .toast.show{opacity:1;transform:translate(-50%,0)}
 
+  /* ---------- 실사용 리뷰 카드 (전체 폭) ---------- */
+  .card-review{
+    grid-column:1/-1;
+    display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);
+    align-items:stretch;
+  }
+  .card-review[hidden]{display:none}
+  .card-review:hover{transform:none;border-color:#E7D3C1}
+  .review-media{
+    position:relative;padding:16px 16px 12px;display:flex;flex-direction:column;gap:10px;
+    background:linear-gradient(150deg,#FFEBD9,#FFD9BB);
+  }
+  .media-tabs{
+    position:relative;z-index:2;display:flex;gap:4px;align-self:flex-start;
+    background:rgba(255,255,255,.8);padding:4px;border-radius:999px;box-shadow:var(--shadow-sm);
+  }
+  .mtab{
+    appearance:none;border:0;background:transparent;color:var(--ink-soft);font-weight:700;font-size:12.5px;
+    padding:7px 13px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:5px;
+    transition:background .18s ease,color .18s ease;
+  }
+  .mtab:hover{color:var(--ink)}
+  .mtab[aria-selected="true"]{background:var(--ink);color:#fff}
+  .media-stage{
+    position:relative;border-radius:16px;overflow:hidden;background:#F3E4D6;
+    aspect-ratio:3/4;box-shadow:var(--shadow-md);
+  }
+  .media-stage img,.media-stage video{
+    position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;
+  }
+  .media-stage video{background:#000}
+  .media-stage [hidden]{display:none}
+  .media-note{margin:auto 0 0;font-size:11.5px;color:#8A6A52;text-align:center}
+  .review-body{padding:26px 28px 24px;gap:13px}
+  .review-body h3{font-size:clamp(19px,2.1vw,23px)}
+  .review-badges{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:2px}
+  .badge.review{background:var(--accent);color:#fff;box-shadow:0 8px 16px -10px rgba(240,103,58,.95)}
+  .badge.solid{background:#F8F1EA;color:var(--ink-soft)}
+  .spec-list{
+    list-style:none;margin:0;padding:14px 16px;background:#FFF9F4;border:1px dashed #F3D6BE;border-radius:14px;
+    display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;
+  }
+  .spec-list li{font-size:13px;color:#4A3B31;display:flex;gap:8px;line-height:1.45;min-width:0}
+  .spec-list li b{font-weight:800;flex:none;color:var(--accent-dark)}
+
   /* ---------- 반응형 ---------- */
   @media (max-width:1000px){
     .grid{grid-template-columns:repeat(2,1fr)}
@@ -329,6 +374,9 @@
     .hero-visual{padding:0}
     .hero-photo{width:min(100%,420px);transform:rotate(-1deg)}
     .hero-copy .note-stack{display:none}
+    .card-review{grid-template-columns:1fr}
+    .review-media{padding:14px 14px 10px}
+    .review-body{padding:22px 22px 20px}
   }
   @media (max-width:760px){
     .wrap{width:min(100% - 28px,var(--max))}
@@ -353,6 +401,8 @@
     .p-grid{grid-template-columns:1fr}
     .principles{margin-top:40px;padding-top:30px}
     .note{flex-direction:column;gap:8px}
+    .spec-list{grid-template-columns:1fr}
+    .review-body{padding:18px 18px 18px}
     footer.site{padding:34px 0 26px}
   }
   @media (prefers-reduced-motion:reduce){
@@ -364,13 +414,13 @@
 <body>
 
 <!-- 시안 안내 띠: 실제 배포할 때는 이 한 줄을 지우면 됩니다 -->
-<div class="demo-bar">🧪 <b>시안 v1</b> · 카드 6개와 가격·링크는 예시입니다. 내 후기와 제휴 링크로 바꿔 쓰세요.</div>
+<div class="demo-bar">🧪 <b>시안 v2</b> · 실사용 리뷰 1건을 반영했습니다. 나머지 카드의 가격·링크는 예시입니다.</div>
 
 <header class="site">
   <div class="wrap nav">
     <a class="brand" href="#top">
       <span class="mark" aria-hidden="true">🧸</span>
-      <span>도도아빠의 일상<small>4살·7살 아빠의 실전 육아 노트</small></span>
+      <span>도도형제<small>4살·7살 형제 아빠의 실전 육아 노트</small></span>
     </a>
     <nav class="links" aria-label="주요 메뉴">
       <a href="#curation">큐레이션</a>
@@ -390,7 +440,7 @@
         <p class="lead">
           장난감은 최소 2주 굴려 보고, 나들이는 실제로 다녀온 뒤에 씁니다.
           형이랑 동생이 같이 놀 수 있는지가 첫 번째 기준이고, 단점은 빼지 않고 그대로 적어요.
-          광고보다 우리 집 후기가 먼저인 육아 큐레이션, 도도아빠의 일상입니다.
+          광고보다 우리 집 후기가 먼저인 육아 큐레이션, 도도형제입니다.
         </p>
         <div class="cta">
           <a class="btn btn-primary" href="#curation">이번 주 추천 보기 →</a>
@@ -406,9 +456,9 @@
             <ul class="note-list">
               <li><span class="e">🌳</span><span><b>화성 융릉·건릉 숲길</b><small>유모차 OK · 2시간 코스 · 아이 무료</small></span></li>
               <li><span class="e">🔬</span><span><b>비 오면 과천과학관</b><small>4살·7살 둘 다 놀 게 있음</small></span></li>
-              <li><span class="e">🚗</span><span><b>요즘 최애 장난감</b><small>듀플로 10474 · 형이 먼저 달려듦</small></span></li>
+              <li><span class="e">🚜</span><span><b>요즘 최애 장난감</b><small>브루더 크레인 트럭 · 형이 붐, 동생이 와이어</small></span></li>
             </ul>
-            <div class="note-foot"><span>2026. 11. 26 기준</span><span class="sign">— 4살·7살 아빠</span></div>
+            <div class="note-foot"><span>2026. 12. 13 기준</span><span class="sign">— 4살·7살 아빠</span></div>
           </div>
         </div>
       </div>
@@ -468,8 +518,8 @@
   <div class="wrap">
     <div class="section-head">
       <h2 id="curation">아빠표 큐레이션</h2>
-      <p>4살·7살 우리 집 기준으로 고른 6가지</p>
-      <p class="count" aria-live="polite"><b id="shown">6</b> / 6개</p>
+      <p>4살·7살 우리 집 기준으로 고른 7가지</p>
+      <p class="count" aria-live="polite"><b id="shown">7</b> / 7개</p>
     </div>
 
     <div class="grid" id="grid"><!-- 카드는 script의 ITEMS 배열에서 자동 생성됩니다 --></div>
@@ -526,7 +576,7 @@
       <div>
         <a class="brand" href="#top">
           <span class="mark" aria-hidden="true">🧸</span>
-          <span>도도아빠의 일상<small>4살·7살 아빠의 실전 육아 노트</small></span>
+          <span>도도형제<small>4살·7살 형제 아빠의 실전 육아 노트</small></span>
         </a>
         <p class="f-desc">
           4살, 7살 두 아들을 키우는 아빠가 직접 사보고 다녀온 것만 골라 기록합니다.
@@ -553,8 +603,8 @@
       상품 가격과 재고는 판매처 사정에 따라 달라질 수 있으며, 본 사이트의 정보는 구매 결정을 돕기 위한 참고 자료입니다.
     </div>
     <div class="copy">
-      <span>© 2026 도도아빠의 일상. All rights reserved.</span>
-      <span>시안 v1 · made by 아빠</span>
+      <span>© 2026 도도형제. All rights reserved.</span>
+      <span>시안 v2 · made by 아빠</span>
     </div>
   </div>
 </footer>
@@ -575,7 +625,38 @@
    url      : ★ 내 제휴 링크를 여기에 넣으세요 (예: 쿠팡 파트너스 링크)
    image    : (선택) 상품 사진 경로/URL. 비우면 이모지 썸네일이 나옵니다.
    ============================================================ */
+const REVIEW = {
+  id: 'brueder-lt1045',
+  cat: 'toy',
+  ages: ['4', '7', 'together'],
+  review: true,
+  title: '브루더 스카니아 × 리페르 LTF 1045-4.1 크레인 트럭',
+  price: '쿠팡 174,000원 · 정가 270,000원 (2026.12 확인)',
+  verdict: '집에 온 날부터 거실이 공사판입니다. 동생은 와이어를 감고, 형은 붐대 각도를 맞추느라 둘이 안 싸워요.',
+  reason: '사진에 보이는 그대로, 4축 8바퀴에 붐대가 어른 키를 넘길 만큼 올라가는 크기라 장난감보다 장비에 가깝습니다. 텔레스코픽 붐은 각도와 길이를 두 단계로 조절할 수 있고, 붐 옆 빨간 손잡이를 돌리면 와이어가 감기면서 훅이 실제로 내려오고 올라갑니다. 지지대(아웃리거) 4개를 펴면 차체가 단단히 버티는데, 동생이 승용차를 쌓아 올리고 형이 크레인으로 옮기는 놀이가 이 걸음 때문에 끊기지 않고 이어집니다. 운전석 경광등, 사이드미러, 사다리까지 살아 있어서 7살은 “진짜 크레인”이라고 부릅니다.',
+  caution: '크고 무겁습니다. 거실 한 칸을 거의 차지하고, 붐을 끝까지 세우면 서랍장 위 물건에 닿을 수 있어요. 4살이 혼자 붐을 잡아당기면 훅이 얼굴 쪽으로 떨어질 수 있으니 붐을 올릴 때는 꼭 옆에서 봐야 합니다. 창문·TV 앞에서는 붐을 세우지 않는 게 안전합니다. 정가 27만원대라 첫 장난감으로는 부담스럽고, 브루더 탈것을 이미 좋아하는 아이의 다음 단계로 맞습니다.',
+  tags: ['브루더', '크레인', '중장비', '역할놀이', '형제같이', '실사용리뷰'],
+  url: '#',
+  alt: '거실에서 두 아들이 함께 노는 브루더 리페르 크레인 트럭, 아웃리거를 펴고 붐을 세운 모습',
+  media: {
+    photo: 'images/brueder-lt1045.jpg',
+    photoSmall: 'images/brueder-lt1045-640.jpg',
+    video: 'videos/brueder-lt1045.mp4',
+    poster: 'images/brueder-lt1045-640.jpg',
+    duration: '11초'
+  },
+  specs: [
+    ['차체', '4축·8바퀴 스카니아 R 시리즈'],
+    ['붐', '각도·길이 조절 (텔레스코픽)'],
+    ['조작', '빨간 손잡이 → 와이어 윈치'],
+    ['지지대', '아웃리거 4개 전개'],
+    ['디테일', '경광등·사이드미러·사다리'],
+    ['표기 연령', '4세 이상']
+  ]
+};
+
 const ITEMS = [
+  REVIEW,
   {
     id: 'duplo-10474',
     cat: 'toy',
@@ -704,7 +785,53 @@ function cardHTML(item){
   </article>`;
 }
 
-grid.innerHTML = ITEMS.map(cardHTML).join('');
+function reviewCardHTML(item){
+  const m = item.media;
+  const specs = item.specs
+    .map(([k, v]) => `<li><b>${esc(k)}</b><span>${esc(v)}</span></li>`)
+    .join('');
+  const searchText = [item.title, item.verdict, item.reason, item.caution, item.price,
+    item.tags.join(' '), CAT_LABEL[item.cat], '실사용 리뷰 후기'].join(' ').toLowerCase();
+  return `
+  <article class="card card-review" data-cat="${esc(item.cat)}" data-ages="${item.ages.join(' ')}"
+           data-search="${esc(searchText)}">
+    <div class="review-media">
+      <div class="media-tabs" role="tablist" aria-label="사진과 영상 선택">
+        <button class="mtab" type="button" role="tab" data-media="photo" aria-selected="true">📷 사진</button>
+        <button class="mtab" type="button" role="tab" data-media="video" aria-selected="false">🎬 영상 ${esc(m.duration)}</button>
+      </div>
+      <div class="media-stage">
+        <img class="media-photo" src="${esc(m.photo)}"
+             srcset="${esc(m.photoSmall)} 640w, ${esc(m.photo)} 1200w"
+             sizes="(max-width:1000px) 92vw, 460px"
+             width="1200" height="1600" loading="lazy" alt="${esc(item.alt)}" />
+        <video class="media-video" controls playsinline preload="metadata" poster="${esc(m.poster)}" hidden>
+          <source src="${esc(m.video)}" type="video/mp4" />
+          브라우저가 영상을 지원하지 않아 재생할 수 없습니다. 사진 탭에서 사진으로 볼 수 있어요.
+        </video>
+      </div>
+      <p class="media-note">아이 얼굴은 일러스트 캐릭터로 가렸어요 · 2026.12 거실 촬영</p>
+    </div>
+    <div class="card-body review-body">
+      <div class="review-badges">
+        <span class="badge review">실사용 리뷰</span>
+        <span class="badge age-together">형제 같이</span>
+        <span class="badge solid">${esc(CAT_LABEL[item.cat])}</span>
+      </div>
+      <h3>${esc(item.title)}</h3>
+      <p class="price">${esc(item.price)}</p>
+      <blockquote class="verdict"><em>아빠 한줄평</em>${esc(item.verdict)}</blockquote>
+      <ul class="spec-list">${specs}</ul>
+      <p class="detail"><b>왜 추천하냐면</b>${esc(item.reason)}</p>
+      <p class="detail caution"><b>주의할 점</b>${esc(item.caution)}</p>
+      <div class="tags">${item.tags.map(t => `<span class="tag">#${esc(t)}</span>`).join('')}</div>
+      <a class="go" href="${esc(item.url || '#')}" data-affiliate="${esc(item.id)}"
+         rel="nofollow sponsored noopener" target="_blank">구매 링크 준비중 <small>↗</small></a>
+    </div>
+  </article>`;
+}
+
+grid.innerHTML = reviewCardHTML(REVIEW) + ITEMS.filter(i => !i.review).map(cardHTML).join('');
 const cards = Array.from(grid.querySelectorAll('.card'));
 
 /* 카테고리별 개수 표시 */
@@ -796,11 +923,24 @@ function showToast(msg){
 }
 
 grid.addEventListener('click', e => {
+  /* 사진 ↔ 영상 탭 */
+  const tab = e.target.closest('.mtab');
+  if (tab) {
+    const card = tab.closest('.card-review');
+    const showVideo = tab.dataset.media === 'video';
+    card.querySelectorAll('.mtab').forEach(b => b.setAttribute('aria-selected', String(b === tab)));
+    const photo = card.querySelector('.media-photo');
+    const video = card.querySelector('.media-video');
+    photo.hidden = showVideo;
+    video.hidden = !showVideo;
+    if (!showVideo && !video.paused) video.pause();
+    return;
+  }
   const link = e.target.closest('a.go');
   if (!link) return;
   if (link.getAttribute('href') === '#') {
     e.preventDefault();
-    showToast('시안이라 아직 링크가 없어요. ITEMS의 url에 제휴 링크를 넣으면 바로 연결됩니다.');
+    showToast('구매 링크를 준비 중이에요. 연결되면 이 버튼에서 바로 이동합니다.');
   }
 });
 </script>
