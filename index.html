@@ -414,7 +414,7 @@
 <body>
 
 <!-- 시안 안내 띠: 실제 배포할 때는 이 한 줄을 지우면 됩니다 -->
-<div class="demo-bar">🧪 <b>시안 v2</b> · 실사용 리뷰 1건을 반영했습니다. 나머지 카드의 가격·링크는 예시입니다.</div>
+<div class="demo-bar">🧪 <b>시안 v2</b> · 실사용 리뷰 2건을 반영했습니다. 나머지 카드의 가격·링크는 예시입니다.</div>
 
 <header class="site">
   <div class="wrap nav">
@@ -456,7 +456,7 @@
             <ul class="note-list">
               <li><span class="e">🌳</span><span><b>화성 융릉·건릉 숲길</b><small>유모차 OK · 2시간 코스 · 아이 무료</small></span></li>
               <li><span class="e">🔬</span><span><b>비 오면 과천과학관</b><small>4살·7살 둘 다 놀 게 있음</small></span></li>
-              <li><span class="e">🚜</span><span><b>요즘 최애 장난감</b><small>브루더 크레인 트럭 · 형이 붐, 동생이 와이어</small></span></li>
+              <li><span class="e">🚛</span><span><b>요즘 최애 장난감</b><small>브루더 레미콘 · 형이 크랭크, 동생이 운전석</small></span></li>
             </ul>
             <div class="note-foot"><span>2026. 12. 13 기준</span><span class="sign">— 4살·7살 아빠</span></div>
           </div>
@@ -518,8 +518,8 @@
   <div class="wrap">
     <div class="section-head">
       <h2 id="curation">아빠표 큐레이션</h2>
-      <p>4살·7살 우리 집 기준으로 고른 7가지</p>
-      <p class="count" aria-live="polite"><b id="shown">7</b> / 7개</p>
+      <p>4살·7살 우리 집 기준으로 고른 8가지</p>
+      <p class="count" aria-live="polite"><b id="shown">8</b> / <span id="total">8</span>개</p>
     </div>
 
     <div class="grid" id="grid"><!-- 카드는 script의 ITEMS 배열에서 자동 생성됩니다 --></div>
@@ -625,6 +625,34 @@
    url      : ★ 내 제휴 링크를 여기에 넣으세요 (예: 쿠팡 파트너스 링크)
    image    : (선택) 상품 사진 경로/URL. 비우면 이모지 썸네일이 나옵니다.
    ============================================================ */
+const REVIEW_MIXER = {
+  id: 'bruder-man-mixer',
+  cat: 'toy',
+  ages: ['4', 'together'],
+  review: true,
+  title: '브루더 MAN TGA 시멘트 믹서 트럭 (BR02744)',
+  price: '쿠팡·G마켓 80,000~86,400원 · 정가 96,000원 (2026.12 확인)',
+  verdict: '집에 온 날부터 거실이 공사판입니다. 4살이 한 손은 운전석, 한 손은 드럼을 짚고 앉아 있고, 형이 크랭크를 돌려 주면 둘이 콘크리트 붓는 놀이를 합니다.',
+  reason: '사진에 보이는 그대로 1:16 스케일, 46.5cm짜리라 4살 가슴께까지 오는 크기입니다. 드럼 옆 크랭크 손잡이를 돌리면 안쪽 날개가 같이 돌아서 진짜 시멘트가 섞이는 것처럼 움직이고, 뒤쪽 접이식 슈트를 펼치면 드럼을 기울여 아래로 흘려보내는 흉내를 낼 수 있어요. 옆구리 물 탱크에 물을 넣고 호스를 열면 물이 실제로 나오고, 운전석을 앞으로 젖히면 엔진룸이 드러납니다. 사이드미러는 접히고 바퀴는 브루더 특유의 고무 재질이라 거실 매트 위에서도 미끄러지지 않고 잘 굴러갑니다. 형은 “레미콘 왔다” 하며 슈트를 받쳐 들고, 동생은 크랭크를 붙잡고 드럼 도는 걸 보는 식으로 역할이 갈려서 둘이 트럭 하나로 30분은 갑니다.',
+  caution: '크고 묵직합니다. 46cm라 장난감 서랍에는 안 들어가고 선반 한 칸을 비워 줘야 해요. 크랭크를 아이가 힘으로 확 돌리면 손잡이가 손등에 부딪힐 수 있어서, 처음 며칠은 옆에서 속도를 맞춰 주는 게 좋습니다. 물을 넣으면 드럼 틈으로 조금 새고, 안을 말리지 않고 뚜껑을 닫아 두면 냄새가 나요. 물놀이는 욕실이나 베란다에서 하세요. 8만원대라 첫 브루더로 사 주기엔 부담스럽고, 이미 브루더 탈것을 굴리고 있는 집의 다음 한 대로 맞습니다.',
+  tags: ['브루더', '레미콘', '시멘트믹서', '중장비', '역할놀이', '형제같이', '실사용리뷰'],
+  url: '#',
+  alt: '거실 매트에서 4살 둘째가 파란 브루더 MAN 레미콘 트럭의 운전석과 믹서 드럼을 양손으로 만지며 노는 모습',
+  media: {
+    photo: 'images/bruder-man-mixer.jpg',
+    photoSmall: 'images/bruder-man-mixer-640.jpg',
+    note: '2026.12 거실 촬영 · 4살 둘째 실사용'
+  },
+  specs: [
+    ['모델', 'MAN TGA BR02744'],
+    ['스케일', '1:16 · 46.5×17.5×26.5cm'],
+    ['드럼', '크랭크 손잡이 회전'],
+    ['배출', '접이식 슈트'],
+    ['디테일', '물 탱크·호스, 틸팅 운전석'],
+    ['표기 연령', '만 4세 이상']
+  ]
+};
+
 const REVIEW = {
   id: 'brueder-lt1045',
   cat: 'toy',
@@ -643,7 +671,8 @@ const REVIEW = {
     photoSmall: 'images/brueder-lt1045-640.jpg',
     video: 'videos/brueder-lt1045.mp4',
     poster: 'images/brueder-lt1045-640.jpg',
-    duration: '11초'
+    duration: '11초',
+    note: '2026.12 거실 촬영 · 두 아들 실사용'
   },
   specs: [
     ['차체', '4축·8바퀴 스카니아 R 시리즈'],
@@ -656,6 +685,7 @@ const REVIEW = {
 };
 
 const ITEMS = [
+  REVIEW_MIXER,
   REVIEW,
   {
     id: 'duplo-10474',
@@ -787,35 +817,40 @@ function cardHTML(item){
 
 function reviewCardHTML(item){
   const m = item.media;
+  const hasVideo = !!m.video;
   const specs = item.specs
     .map(([k, v]) => `<li><b>${esc(k)}</b><span>${esc(v)}</span></li>`)
     .join('');
+  const ageBadges = item.ages
+    .map(a => `<span class="badge age-${esc(a)}">${esc(AGE_LABEL[a] || a)}</span>`)
+    .join('');
   const searchText = [item.title, item.verdict, item.reason, item.caution, item.price,
     item.tags.join(' '), CAT_LABEL[item.cat], '실사용 리뷰 후기'].join(' ').toLowerCase();
-  return `
-  <article class="card card-review" data-cat="${esc(item.cat)}" data-ages="${item.ages.join(' ')}"
-           data-search="${esc(searchText)}">
-    <div class="review-media">
+  const tabs = hasVideo ? `
       <div class="media-tabs" role="tablist" aria-label="사진과 영상 선택">
         <button class="mtab" type="button" role="tab" data-media="photo" aria-selected="true">📷 사진</button>
         <button class="mtab" type="button" role="tab" data-media="video" aria-selected="false">🎬 영상 ${esc(m.duration)}</button>
-      </div>
+      </div>` : '';
+  const videoEl = hasVideo ? `
+        <video class="media-video" controls playsinline preload="metadata" poster="${esc(m.poster)}" hidden>
+          <source src="${esc(m.video)}" type="video/mp4" />
+          브라우저가 영상을 지원하지 않아 재생할 수 없습니다. 사진 탭에서 사진으로 볼 수 있어요.
+        </video>` : '';
+  return `
+  <article class="card card-review" data-cat="${esc(item.cat)}" data-ages="${item.ages.join(' ')}"
+           data-search="${esc(searchText)}">
+    <div class="review-media">${tabs}
       <div class="media-stage">
         <img class="media-photo" src="${esc(m.photo)}"
              srcset="${esc(m.photoSmall)} 640w, ${esc(m.photo)} 1200w"
              sizes="(max-width:1000px) 92vw, 460px"
-             width="1200" height="1600" loading="lazy" alt="${esc(item.alt)}" />
-        <video class="media-video" controls playsinline preload="metadata" poster="${esc(m.poster)}" hidden>
-          <source src="${esc(m.video)}" type="video/mp4" />
-          브라우저가 영상을 지원하지 않아 재생할 수 없습니다. 사진 탭에서 사진으로 볼 수 있어요.
-        </video>
+             width="1200" height="1600" loading="lazy" alt="${esc(item.alt)}" />${videoEl}
       </div>
-      <p class="media-note">2026.12 거실 촬영 · 두 아들 실사용</p>
+      <p class="media-note">${esc(m.note || '2026.12 거실 촬영')}</p>
     </div>
     <div class="card-body review-body">
       <div class="review-badges">
-        <span class="badge review">실사용 리뷰</span>
-        <span class="badge age-together">형제 같이</span>
+        <span class="badge review">실사용 리뷰</span>${ageBadges}
         <span class="badge solid">${esc(CAT_LABEL[item.cat])}</span>
       </div>
       <h3>${esc(item.title)}</h3>
@@ -831,8 +866,9 @@ function reviewCardHTML(item){
   </article>`;
 }
 
-grid.innerHTML = reviewCardHTML(REVIEW) + ITEMS.filter(i => !i.review).map(cardHTML).join('');
+grid.innerHTML = ITEMS.map(i => i.review ? reviewCardHTML(i) : cardHTML(i)).join('');
 const cards = Array.from(grid.querySelectorAll('.card'));
+document.getElementById('total').textContent = ITEMS.length;
 
 /* 카테고리별 개수 표시 */
 document.querySelectorAll('[data-count]').forEach(el => {
