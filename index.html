@@ -440,9 +440,9 @@
             <div class="note-head">✍️ 아빠의 이번 주 메모</div>
             <h2>주말 계획, 아직 안 짰다면</h2>
             <ul class="note-list">
-              <li><span class="e">🌳</span><span><b>화성 융릉·건릉 숲길</b><small>유모차 OK · 2시간 코스 · 아이 무료</small></span></li>
+              <li><span class="e">🚜</span><span><b>거실 공사판</b><small>중장비 3대장 출동 · 레미콘·크레인·포크레인</small></span></li>
               <li><span class="e">🔬</span><span><b>비 오면 과천과학관</b><small>4살·7살 둘 다 놀 게 있음</small></span></li>
-              <li><span class="e">🚛</span><span><b>요즘 최애 장난감</b><small>브루더 레미콘 · 형이 크랭크, 동생이 운전석</small></span></li>
+              <li><span class="e">🎮</span><span><b>요즘 최애 장난감</b><small>RC 포크레인 · 동생이 버킷, 형이 리모컨</small></span></li>
             </ul>
             <div class="note-foot"><span>2026. 12. 13 기준</span><span class="sign">— 4살·7살 아빠</span></div>
           </div>
@@ -493,7 +493,7 @@
       <div class="search" id="searchBox">
         <span class="ico" aria-hidden="true">🔍</span>
         <label for="q" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">키워드 검색</label>
-        <input id="q" type="search" placeholder="키워드로 찾기 (예: 브루더, 레미콘, 크레인)" autocomplete="off" />
+        <input id="q" type="search" placeholder="키워드로 찾기 (예: 브루더, 레미콘, 포크레인)" autocomplete="off" />
         <button class="clear" id="clearQ" type="button" aria-label="검색어 지우기">✕</button>
       </div>
     </div>
@@ -505,7 +505,7 @@
     <div class="section-head">
       <h2 id="curation">아빠표 큐레이션</h2>
       <p>4살·7살 우리 집 기준으로 직접 사보고 써본 것</p>
-      <p class="count" aria-live="polite"><b id="shown">2</b> / <span id="total">2</span>개</p>
+      <p class="count" aria-live="polite"><b id="shown">3</b> / <span id="total">3</span>개</p>
     </div>
 
     <div class="grid" id="grid"><!-- 카드는 script의 ITEMS 배열에서 자동 생성됩니다 --></div>
@@ -609,6 +609,34 @@
    url      : ★ 내 제휴 링크를 여기에 넣으세요 (예: 쿠팡 파트너스 링크)
    image    : (선택) 상품 사진 경로/URL. 비우면 이모지 썸네일이 나옵니다.
    ============================================================ */
+const REVIEW_EXCAVATOR = {
+  id: 'huina-550hd',
+  cat: 'toy',
+  ages: ['4', '7', 'together'],
+  review: true,
+  title: '후이나 550HD 1:14 합금 RC 굴삭기 (포크레인)',
+  price: '쿠팡 97,380원 · 와우쿠폰가 78,380원 (2026.12 확인)',
+  verdict: '거실 매트에서 진짜 공사가 벌어집니다. 4살이 리모컨을 두 손으로 감싸 쥐고 30분을 앉아 있어요. 버킷이 쇠라서 블록을 퍼 올릴 때 “철컥” 소리가 납니다.',
+  reason: '사진 그대로 1:14 스케일이라 4살 무릎 높이쯤 되는 크기입니다. 상부가 680도까지 돌아가고 붐대·암·버킷이 각각 따로 움직여서, 파고 → 들어 올리고 → 옆으로 버리는 동작이 진짜 굴삭기 순서대로 나옵니다. 버킷과 캐빈이 합금이라 레고나 블록을 퍼 올려도 휘지 않고, 무한궤도는 고무 재질이라 거실 매트에서 미끄러지지 않고 제자리 회전도 됩니다. 2.4GHz라 형이 다른 RC를 같이 켜 놔도 서로 안 잡히고, LED에 엔진음까지 켜 두면 형은 “덤프트럭 대기” 하면서 옆에서 같이 놉니다. 버킷에 블록을 담아 옮기는 놀이가 되니까 4살 손힘으로도 조작이 됩니다.',
+  caution: '리모컨 버튼이 21채널입니다. 어른도 처음엔 헷갈려서, 처음 며칠은 아빠나 형이 시범을 보여 줘야 4살이 감을 잡아요. 합금 버킷은 진짜 쇠라 무겁습니다. 손가락이나 발등 위로 버킷을 내려찍지 않게 옆에서 봐 주세요. 궤도 틈에 머리카락·실이 잘 끼니까 놀고 나면 바닥을 한 번 훑어 주는 게 좋습니다. 이 링크 상품은 해외직구라 배송이 2주 이상 걸리고(2026.12 기준 12/29 도착 예정), 반품 왕복비가 71,800원으로 비쌉니다. 조종기 AA 건전지는 별도이고, 한 번 충전에 20분 정도라 배터리를 하나 더 사 두면 주말이 편해요. 표기 연령은 6~12세(14+)라 4살은 반드시 어른과 같이 놀아야 합니다.',
+  tags: ['후이나', '포크레인', '굴삭기', 'RC', '중장비', '합금버킷', '형제같이', '실사용리뷰'],
+  url: 'https://link.coupang.com/a/jrkNBf27u8',
+  alt: '거실 매트 위에서 4살 둘째가 후이나 HUINA RC 포크레인의 합금 버킷을 만지며 리모컨을 든 채 노는 모습',
+  media: {
+    photo: 'images/huina-rc-excavator.jpg',
+    photoSmall: 'images/huina-rc-excavator-640.jpg',
+    note: '2026.12 거실 촬영 · 4살 둘째 실사용'
+  },
+  specs: [
+    ['모델', 'Huina 550HD'],
+    ['스케일', '1:14 · 합금 버킷'],
+    ['조종', '21채널 · 2.4GHz'],
+    ['회전', '상부 680도 회전'],
+    ['주행', '무한궤도 트랙 (고무)'],
+    ['표기 연령', '6~12세 (14+)']
+  ]
+};
+
 const REVIEW_MIXER = {
   id: 'bruder-man-mixer',
   cat: 'toy',
@@ -669,6 +697,7 @@ const REVIEW = {
 };
 
 const ITEMS = [
+  REVIEW_EXCAVATOR,
   REVIEW_MIXER,
   REVIEW,
   {
