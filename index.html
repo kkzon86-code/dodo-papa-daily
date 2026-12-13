@@ -16,7 +16,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧸</text></svg>" />
 <style>
   /* ============================================================
-     도도형제의 일상 — 시안 v2 (단일 파일 / 외부 의존성 없음)
+     도도형제의 일상 — 4살·7살 형제 아빠의 실전 육아 노트 (단일 파일 / 외부 의존성 없음)
      색·글꼴·카드 내용은 아래 :root 와 ITEMS 배열에서 한 번에 바꿀 수 있습니다.
      ============================================================ */
   :root{
@@ -59,13 +59,6 @@
   ::selection{background:var(--accent-soft)}
   .wrap{width:min(100% - 40px,var(--max));margin-inline:auto}
 
-  /* ---------- 상단 안내 띠 (시안 표시 · 배포 시 삭제 가능) ---------- */
-  .demo-bar{
-    background:#2B2622;color:#FFE9DC;font-size:12.5px;letter-spacing:.01em;
-    text-align:center;padding:7px 16px;
-  }
-  .demo-bar b{color:var(--yellow);font-weight:700}
-
   /* ---------- 헤더 ---------- */
   header.site{
     position:sticky;top:0;z-index:50;
@@ -84,10 +77,6 @@
   .nav .links{display:flex;gap:22px;margin-left:auto;font-size:14.5px;font-weight:600}
   .nav .links a{text-decoration:none;color:var(--ink-soft);padding:6px 2px;border-bottom:2px solid transparent}
   .nav .links a:hover{color:var(--ink);border-bottom-color:var(--accent)}
-  .chip-demo{
-    display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--accent-dark);
-    background:var(--accent-soft);border:1px dashed #F3B79F;padding:4px 10px;border-radius:999px;white-space:nowrap;
-  }
 
   /* ---------- 히어로 ---------- */
   .hero{position:relative;overflow:hidden;padding:64px 0 40px}
@@ -187,6 +176,7 @@
   .tab:hover{border-color:#E0CBB8;color:var(--ink)}
   .tab[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff;box-shadow:var(--shadow-sm)}
   .tab .num{font-size:11.5px;font-weight:700;opacity:.6}
+  .tab[hidden]{display:none}
   .tab[data-age="4"][aria-pressed="true"]{background:var(--accent);border-color:var(--accent)}
   .tab[data-age="7"][aria-pressed="true"]{background:var(--blue);border-color:var(--blue)}
   .tab[data-age="together"][aria-pressed="true"]{background:var(--green);border-color:var(--green)}
@@ -414,9 +404,6 @@
 </head>
 <body>
 
-<!-- 시안 안내 띠: 실제 배포할 때는 이 한 줄을 지우면 됩니다 -->
-<div class="demo-bar">🧪 <b>시안 v2</b> · 실사용 리뷰 2건을 반영했습니다. 나머지 카드의 가격·링크는 예시입니다.</div>
-
 <header class="site">
   <div class="wrap nav">
     <a class="brand" href="#top">
@@ -428,7 +415,6 @@
       <a href="#principles">운영 원칙</a>
       <a href="#about-money">수익화 안내</a>
     </nav>
-    <span class="chip-demo">DEMO</span>
   </div>
 </header>
 
@@ -508,7 +494,7 @@
       <div class="search" id="searchBox">
         <span class="ico" aria-hidden="true">🔍</span>
         <label for="q" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">키워드 검색</label>
-        <input id="q" type="search" placeholder="키워드로 찾기 (예: 카시트, 실내, 블록)" autocomplete="off" />
+        <input id="q" type="search" placeholder="키워드로 찾기 (예: 브루더, 레미콘, 크레인)" autocomplete="off" />
         <button class="clear" id="clearQ" type="button" aria-label="검색어 지우기">✕</button>
       </div>
     </div>
@@ -519,8 +505,8 @@
   <div class="wrap">
     <div class="section-head">
       <h2 id="curation">아빠표 큐레이션</h2>
-      <p>4살·7살 우리 집 기준으로 고른 8가지</p>
-      <p class="count" aria-live="polite"><b id="shown">8</b> / <span id="total">8</span>개</p>
+      <p>4살·7살 우리 집 기준으로 직접 사보고 써본 것</p>
+      <p class="count" aria-live="polite"><b id="shown">2</b> / <span id="total">2</span>개</p>
     </div>
 
     <div class="grid" id="grid"><!-- 카드는 script의 ITEMS 배열에서 자동 생성됩니다 --></div>
@@ -563,7 +549,7 @@
             이 사이트는 쿠팡 파트너스 등 제휴 마케팅 활동의 일환으로 일정액의 수수료를 제공받을 수 있습니다.
             링크를 눌러 구매하셔도 <b>결제 금액은 똑같고</b>, 그 수수료가 사이트 운영비(아이 간식값)로 쓰입니다.
             가격·재고는 실시간으로 바뀌므로 <b>구매 전 링크에서 최종 금액을 꼭 확인</b>해 주세요.
-            <br>문의·제안: <code>hello@example.com</code> (시안용 주소입니다)
+            <br>문의·제안: <a href="mailto:kkzon86@naver.com"><code>kkzon86@naver.com</code></a>
           </p>
         </div>
       </div>
@@ -591,10 +577,9 @@
         <a href="#about-money">수익화 안내</a>
       </div>
       <div class="f-links">
-        <b>알림</b>
-        <a href="#top">주말 나들이 소식 (준비 중)</a>
-        <a href="#top">제휴·협업 문의</a>
-        <a href="#top">개인정보처리방침</a>
+        <b>문의</b>
+        <a href="mailto:kkzon86@naver.com">kkzon86@naver.com</a>
+        <a href="#about-money">제휴 링크·수수료 안내</a>
       </div>
     </div>
 
@@ -604,7 +589,7 @@
     </div>
     <div class="copy">
       <span>© 2026 도도형제의 일상. All rights reserved.</span>
-      <span>시안 v2 · made by 아빠</span>
+      <span>도도형제의 일상 · made by 아빠</span>
     </div>
   </div>
 </footer>
@@ -868,14 +853,20 @@ function reviewCardHTML(item){
   </article>`;
 }
 
-grid.innerHTML = ITEMS.map(i => i.review ? reviewCardHTML(i) : cardHTML(i)).join('');
+/* 화면에는 실사용 리뷰(review: true)만 싣습니다.
+   ITEMS 안의 나머지 항목은 다음 리뷰를 쓸 때를 위해 데이터로만 보관합니다. */
+const LIVE_ITEMS = ITEMS.filter(i => i.review === true);
+grid.innerHTML = LIVE_ITEMS.map(reviewCardHTML).join('');
 const cards = Array.from(grid.querySelectorAll('.card'));
-document.getElementById('total').textContent = ITEMS.length;
+document.getElementById('total').textContent = LIVE_ITEMS.length;
 
-/* 카테고리별 개수 표시 */
-document.querySelectorAll('[data-count]').forEach(el => {
-  const key = el.getAttribute('data-count');
-  el.textContent = key === 'all' ? ITEMS.length : ITEMS.filter(i => i.cat === key).length;
+/* 카테고리별 개수 표시 — 0건인 카테고리 버튼은 숨깁니다 */
+document.querySelectorAll('.tab[data-cat]').forEach(btn => {
+  const key = btn.getAttribute('data-cat');
+  const n = key === 'all' ? LIVE_ITEMS.length : LIVE_ITEMS.filter(i => i.cat === key).length;
+  const numEl = btn.querySelector('.num');
+  if (numEl) numEl.textContent = n;
+  if (key !== 'all' && n === 0) btn.hidden = true;
 });
 
 /* ============================================================

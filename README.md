@@ -1,12 +1,18 @@
-# 🧸 도도형제의 일상 — 시안 v2
+# 🧸 도도형제의 일상
 
-4살·7살 두 아들 아빠의 육아템·장난감·나들이 큐레이션 사이트 **도도형제의 일상**입니다. (이전 이름 '도도아빠의 일상' → '도도형제'를 거쳐 2026-12-13에 '도도형제의 일상'으로 변경)
-빌드 도구 없이 `index.html` 하나로 열리고, 그대로 GitHub Pages·Netlify에 올릴 수 있습니다.
+4살·7살 두 아들 아빠가 직접 사보고 다녀온 것만 골라 기록하는 육아템·장난감 큐레이션 사이트 **도도형제의 일상**입니다. (이전 이름 '도도아빠의 일상' → 2026-12-13 '도도형제의 일상'으로 변경)
+빌드 도구 없이 `index.html` 하나로 열리고, 그대로 GitHub Pages에 올라가 있습니다.
 
-- 미리보기 이미지: `../downloads/site-preview.png` (데스크톱+모바일 합본)
-- 파일: `index.html` (사이트 전부) · `images/dodo-kids.jpg` (히어로 대표 사진, 900×1200) · `images/dodo-kids-640.jpg` (모바일용 640×853) · `images/brueder-lt1045.jpg` (실사용 리뷰 사진, 1200×1600) · `videos/brueder-lt1045.mp4` (리뷰 영상, 720×1280 H.264, 11초) · `images/bruder-man-mixer.jpg` (레미콘 리뷰 사진, 1200×1600) · `images/bruder-man-mixer-640.jpg` (모바일용 640×853) · `README.md` (이 문서)
-- `test_site.py`, `site_shots.py`, `make_preview.py` 는 검증·캡처용 개발 파일이라 **배포할 때는 안 올려도 됩니다.**
-  (이 작업환경에서 다시 렌더링할 때는 `LD_LIBRARY_PATH=/workspace/syslibs/root/usr/lib/x86_64-linux-gnu python test_site.py` 처럼 실행합니다.)
+- 운영 주소: https://kkzon86-code.github.io/dodo-papa-daily/
+- 파일: `index.html` (사이트 전부) · `images/dodo-kids.jpg` (히어로 대표 사진, 900×1200) · `images/dodo-kids-640.jpg` (모바일용 640×853) · `images/bruder-man-mixer.jpg` (레미콘 리뷰 사진, 1200×1600) · `images/bruder-man-mixer-640.jpg` (모바일용) · `images/brueder-lt1045.jpg` / `images/brueder-lt1045-640.jpg` (크레인 리뷰 사진) · `videos/brueder-lt1045.mp4` (리뷰 영상, 720×1280 H.264, 11초) · `README.md` (이 문서)
+- `test_site.py`, `site_shots.py`, `make_preview.py` 는 검증·캡처용 개발 파일로, 사이트 동작에는 쓰이지 않습니다.
+
+## 지금 공개 중인 내용 (정식 운영)
+
+- 공개 카드: **실사용 리뷰 2건** — 브루더 MAN TGA 시멘트 믹서 트럭(BR02744), 브루더 스카니아 × 리페르 LTF 1045-4.1 크레인 트럭. 두 카드 모두 실제 쿠팡 파트너스 제휴 링크(`https://link.coupang.com/a/...`)로 연결됩니다.
+- 예시 카드 6건은 `ITEMS` 배열에 데이터로만 남아 있고 화면에는 싣지 않습니다(`review: true` 인 항목만 렌더링). 나들이·육아템처럼 0건인 카테고리 탭은 자동으로 숨겨집니다.
+- 모든 리뷰 카드와 푸터에 공정거래위원회 고지(쿠팡 파트너스 수수료 문구)가 표시됩니다.
+- 문의: kkzon86@naver.com
 
 ## 1. 바로 열어 보기
 
@@ -22,25 +28,26 @@
   id: 'duplo-10474',          // 카드 구분용 이름 (아무거나, 중복만 피하기)
   cat: 'toy',                 // 'toy'(장난감) | 'outing'(나들이) | 'gear'(육아템)
   ages: ['4', 'together'],    // '4' | '7' | 'together' — 여러 개 OK
+  review: true,               // true면 실사용 리뷰 카드로 그리고, 화면에 공개됨
   emoji: '🚗',                // 사진이 없을 때 보이는 이모지
-  title: '레고 듀플로 10474 나의 첫 자동차',
-  price: '정가 29,900원 · 할인가 24,200원 (2026.11 확인)',
+  title: '상품 이름',
+  price: '80,000~86,400원 (2026.12 확인)',
   verdict: '아빠의 실전 한줄평',
   reason: '왜 추천하는지',
   caution: '주의할 점 (안 맞는 집은 안 맞다고)',
   tags: ['블록', '조립'],      // 검색에도 걸리는 키워드
-  url: '#',                   // ★ 여기에 내 제휴 링크를 붙여넣기
+  url: 'https://link.coupang.com/a/...',  // ★ 내 제휴 링크
   image: ''                   // (선택) 상품 사진 URL. 넣으면 이모지 대신 사진이 나옴
 }
 ```
 
-- **제휴 링크 넣기**: `url: '#'` 을 `url: 'https://link.coupang.com/a/...'` 처럼 바꾸면
-  `최저가·상세 보기` 버튼이 새 창으로 열립니다. (`rel="nofollow sponsored"` 는 그대로 두세요 — 제휴 링크 표시입니다.)
+- **공개 기준**: 화면에는 `review: true` 인 항목만 나갑니다. 아직 쓰지 않은 항목은 `review` 를 빼 두면 데이터로만 남고 사이트에는 보이지 않습니다.
+- **제휴 링크 넣기**: `url` 에 제휴 링크를 넣으면 `쿠팡에서 가격 보기` 버튼이 새 창으로 열립니다. (`rel="nofollow sponsored noopener noreferrer"` 는 그대로 두세요 — 제휴 링크 표시입니다.)
 - **사진 넣기**: 상품 이미지 주소를 `image` 에 넣으면 썸네일이 사진으로 바뀝니다.
   파일로 가지고 있다면 `images/duplo.jpg` 처럼 같은 폴더에 두고 경로를 적으면 됩니다.
 - **카드 추가/삭제**: `ITEMS` 에 `{ ... }` 를 추가하거나 지우면 됩니다.
-  카테고리 탭의 숫자(전체 8, 장난감 4 …)는 자동으로 다시 계산됩니다.
-- **실사용 리뷰 카드**: `review: true` 가 붙은 객체(`REVIEW_MIXER`, `REVIEW`)는 전체 폭 2단 리뷰 카드(사진·스펙 표)로 따로 그립니다. 사진은 `media.photo`, 영상은 `media.video` 경로만 바꾸면 되고, `media.video` 를 비우면 사진만 나오고 영상 탭은 사라집니다.
+  카테고리 탭의 숫자(전체 2, 장난감 2 …)는 자동으로 다시 계산되고, 0건 카테고리 탭은 숨겨집니다.
+- **실사용 리뷰 카드**: `review: true` 가 붙은 객체(`REVIEW_MIXER`, `REVIEW`)는 전체 폭 2단 리뷰 카드(사진·스펙 표)로 그립니다. 사진은 `media.photo`, 영상은 `media.video` 경로만 바꾸면 되고, `media.video` 를 비우면 사진만 나오고 영상 탭은 사라집니다.
 - **카테고리 이름 바꾸기**: `const CAT_LABEL = { toy: '장난감', outing: '나들이', gear: '육아템' };`
 - **연령 필터 이름 바꾸기**: `const AGE_LABEL` (예: '4살 추천' → '4세 추천')
 
@@ -52,45 +59,34 @@
 | 브라우저 탭 제목·검색 설명 | `<title>`, `<meta name="description">` |
 | 히어로 큰 문구 | `.hero-copy` 의 `<h1>`, `<p class="lead">` |
 | 이번 주 메모 카드 | `.note-card` 안 (지워도 레이아웃은 유지됩니다) |
-| 문의 이메일 | `.note` 안 `hello@example.com` |
+| 문의 이메일 | `.note` 안 `kkzon86@naver.com` |
 | **공정위 문구** | `<footer>` 안 `.disclosure` — **지우지 마세요** (제휴 마케팅 필수 고지) |
-| 시안 표시 띠 | 맨 위 `<div class="demo-bar">…</div>` 한 줄 삭제 |
-| 헤더의 `DEMO` 칩 | `<span class="chip-demo">DEMO</span>` 삭제 |
 
 색을 바꾸고 싶으면 CSS 맨 위 `:root` 의 `--accent`(주황), `--cream`(배경), `--ink`(글자)만 바꿔도 전체 톤이 바뀝니다.
 
 ## 4. 배포하기
 
-**GitHub Pages**
-1. GitHub에 새 저장소를 만들고 `index.html` 을 올립니다(드래그 업로드 가능).
-2. 저장소 → Settings → Pages → Source: `Deploy from a branch` → `main` / `/(root)` → Save.
-3. 1~2분 뒤 `https://아이디.github.io/저장소이름/` 으로 열립니다.
-
-**Netlify (제일 간단)**
-1. https://app.netlify.com/drop 에 `index.html` 을 끌어다 놓으면 끝. 주소가 바로 나옵니다.
-2. 나중에 도메인을 붙이려면 Site settings → Domain management.
-
-> 쿠팡 파트너스는 **사이트 심사**를 거칩니다. 카드가 몇 개뿐인 한 페이지보다
-> ① 소개 페이지 ② 개인정보처리방침 ③ 글(리뷰) 몇 편이 있는 사이트가 통과에 유리합니다.
+이 저장소는 GitHub Pages(`main` 브랜치 루트)로 배포됩니다. `index.html` 을 고쳐 push하면 1~2분 뒤 https://kkzon86-code.github.io/dodo-papa-daily/ 에 반영됩니다.
 
 ## 5. 다음 단계 아이디어
 
 - 카드 클릭 → **상세 리뷰 페이지**로 이어지게 (검색 유입은 상세 페이지에서 나옵니다)
-- 나머지 카드도 실제 사진·상품 사진으로 교체 (지금은 실사용 리뷰 2건만 실제 사진)
+- 새 리뷰를 쓰면 `review: true` 로 올려 공개 (지금은 실사용 리뷰 2건)
 - 주말 나들이만 모은 페이지, 7살 보드게임 모음처럼 **주제별 페이지** 추가
 - 방문자 분석: Google Analytics 또는 네이버 애널리틱스 코드 삽입
 - 카카오톡 공유 미리보기용 `og:image` 1200×630 버전 만들기 (지금은 히어로 사진 900×1200을 그대로 씁니다)
 
 ## 6. 동작 검증 결과 (2026-12-13 갱신)
 
-Chromium 실제 렌더링으로 70개 항목을 확인했습니다 (`test_site.py`, 실사용 리뷰 카드 2건·사진·영상 점검 포함).
+Chromium 실제 렌더링으로 117개 항목을 확인했습니다 (`test_site.py`).
 
-- 카드 8개 렌더, 카테고리 개수(전체 8 / 장난감 4 / 나들이 2 / 육아템 2) 자동 표시
-- 실사용 리뷰 카드 2건(브루더 레미콘·크레인): 사진 로드, 크레인은 사진↔영상 탭 전환·`controls playsinline preload=metadata`·poster 연결
+- 카드 2개(실사용 리뷰 2건)만 렌더, 카테고리 개수(전체 2 / 장난감 2) 자동 표시, 나들이·육아템 탭 자동 숨김
+- 두 리뷰 카드의 제휴 링크 2개가 실제 `link.coupang.com` 주소로 연결, `target="_blank"`·`rel` 확인
+- DEMO 칩·시안 띠·`example.com` 자리표시자 없음
+- 리뷰 카드 2건: 사진 로드, 크레인은 사진↔영상 탭 전환·`controls playsinline preload=metadata`·poster 연결
 - 카테고리·연령·검색 **조합** 필터, 결과 개수 표시, 0건일 때 빈 상태 + 초기화
 - 검색어 지우기 버튼, 모바일 1열 레이아웃, 가로 스크롤 없음
-- 제휴 링크가 `#` 일 때 안내 토스트 표시
 - 콘솔 오류 0건
 
-> 카드에 적힌 가격·요금은 2026년 11~12월에 확인한 값입니다(과천과학관·융건릉 공식 안내, 브루더 크레인은 쿠팡·다나와, 레미콘은 쿠팡·G마켓 2026.12.13 기준).
-> 판매처 가격은 자주 바뀌니, 글을 올릴 때 한 번 더 확인해 주세요.
+> 카드에 적힌 가격·요금은 2026년 12월에 확인한 값입니다(브루더 레미콘은 쿠팡·G마켓, 크레인은 쿠팡 기준).
+> 판매처 가격은 자주 바뀌니, 구매 전 링크에서 최종 금액을 확인해 주세요.
