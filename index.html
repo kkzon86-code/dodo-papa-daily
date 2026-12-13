@@ -373,7 +373,6 @@
     .wrap{width:min(100% - 28px,var(--max))}
     .nav{height:60px;gap:12px}
     .nav .links{display:none}
-    .nav .chip-demo{margin-left:auto}
     .hero{padding:40px 0 26px}
     .hero h1{max-width:100%}
     .facts{grid-template-columns:1fr;gap:8px;margin-top:28px}
@@ -940,7 +939,7 @@ document.getElementById('resetBtn').addEventListener('click', () => {
 applyFilter();
 
 /* ============================================================
-   4) 제휴 링크 버튼 — url이 '#'이면 시안 안내 토스트
+   4) 제휴 링크 버튼 — url이 '#'인 미연결 카드에는 안내 토스트
    ============================================================ */
 const toast = document.getElementById('toast');
 let toastTimer = null;
