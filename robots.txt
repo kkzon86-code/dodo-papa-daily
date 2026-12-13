@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kkzon86-code.github.io/dodo-papa-daily/sitemap.xml
