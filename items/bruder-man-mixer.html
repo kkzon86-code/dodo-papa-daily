@@ -87,12 +87,19 @@
         </div>
 
         <div class="item-media">
-
+          <div class="media-tabs" role="tablist" aria-label="사진과 영상 선택">
+            <button class="mtab" type="button" role="tab" data-media="photo" aria-selected="true">📷 사진</button>
+            <button class="mtab" type="button" role="tab" data-media="video" aria-selected="false">🎬 영상 5초</button>
+          </div>
           <div class="media-stage">
             <img class="media-photo" src="../images/bruder-man-mixer.jpg"
                  srcset="../images/bruder-man-mixer-640.jpg 640w, ../images/bruder-man-mixer.jpg 1200w"
                  sizes="(max-width:1000px) 92vw, 460px"
                  width="1200" height="1600" fetchpriority="high" alt="거실 매트에서 4살 둘째가 파란 브루더 MAN 레미콘 트럭의 운전석과 믹서 드럼을 양손으로 만지며 노는 모습" />
+            <video class="media-video" controls playsinline preload="metadata" poster="../images/bruder-man-mixer-640.jpg" hidden>
+              <source src="../videos/bruder-man-mixer.mp4" type="video/mp4" />
+              브라우저가 영상을 지원하지 않아 재생할 수 없습니다. 사진 탭에서 사진으로 볼 수 있어요.
+            </video>
           </div>
           <p class="media-note">2026.12 거실 촬영 · 4살 둘째 실사용</p>
         </div>
@@ -133,7 +140,7 @@
     </article>
 
     <section class="pn" aria-label="다른 리뷰">
-      <h2>다른 리뷰도 보실래요? <small>2개 더</small></h2>
+      <h2>다른 리뷰도 보실래요? <small>4개 더</small></h2>
       <div class="pn-grid">
       <a class="pn-card prev" href="huina-550hd.html">
         <img src="../images/huina-rc-excavator-640.jpg" width="640" height="853"

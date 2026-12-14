@@ -87,12 +87,19 @@
         </div>
 
         <div class="item-media">
-
+          <div class="media-tabs" role="tablist" aria-label="사진과 영상 선택">
+            <button class="mtab" type="button" role="tab" data-media="photo" aria-selected="true">📷 사진</button>
+            <button class="mtab" type="button" role="tab" data-media="video" aria-selected="false">🎬 영상 5초</button>
+          </div>
           <div class="media-stage">
             <img class="media-photo" src="../images/huina-rc-excavator.jpg"
                  srcset="../images/huina-rc-excavator-640.jpg 640w, ../images/huina-rc-excavator.jpg 1200w"
                  sizes="(max-width:1000px) 92vw, 460px"
                  width="1200" height="1600" fetchpriority="high" alt="거실 매트 위에서 4살 둘째가 후이나 HUINA RC 포크레인의 합금 버킷을 만지며 리모컨을 든 채 노는 모습" />
+            <video class="media-video" controls playsinline preload="metadata" poster="../images/huina-rc-excavator-640.jpg" hidden>
+              <source src="../videos/huina-rc-excavator.mp4" type="video/mp4" />
+              브라우저가 영상을 지원하지 않아 재생할 수 없습니다. 사진 탭에서 사진으로 볼 수 있어요.
+            </video>
           </div>
           <p class="media-note">2026.12 거실 촬영 · 4살 둘째 실사용</p>
         </div>
@@ -133,14 +140,14 @@
     </article>
 
     <section class="pn" aria-label="다른 리뷰">
-      <h2>다른 리뷰도 보실래요? <small>2개 더</small></h2>
+      <h2>다른 리뷰도 보실래요? <small>4개 더</small></h2>
       <div class="pn-grid">
-      <a class="pn-card prev" href="bruder-ltf1045.html">
-        <img src="../images/brueder-lt1045-640.jpg" width="640" height="853"
-             loading="lazy" alt="브루더 스카니아 × 리페르 LTF 1045-4.1 크레인 트럭 리뷰 사진" />
+      <a class="pn-card prev" href="replica-heavy-truck-rc.html">
+        <img src="../images/replica-heavy-truck-rc-640.jpg" width="640" height="853"
+             loading="lazy" alt="레프리카 2.4GHz 1:12 빅스케일 트레일러 RC 트럭 (WW11454) 리뷰 사진" />
         <span>
           <span class="k">← 이전 리뷰</span>
-          <b>브루더 리페르 크레인 (LTF 1045-4.1)</b>
+          <b>레프리카 1:12 트레일러 RC 트럭</b>
           <span class="s">4살 추천 · 7살 추천 · 형제 같이</span>
         </span>
       </a>
