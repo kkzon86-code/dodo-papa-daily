@@ -545,3 +545,28 @@
   .shorts-player{max-width:280px}
   .shorts-info h2{font-size:19px}
 }
+
+/* ── 형제 에피소드 섹션 ──────────────────────────────────── */
+.episodes-sec{padding:34px 0 6px}
+.ep-grid{display:grid;gap:18px}
+.ep-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 6px 20px rgba(43,38,34,.04);display:grid;grid-template-columns:260px 1fr;gap:28px;align-items:center}
+.ep-player{position:relative;border-radius:16px;overflow:hidden;background:#111;aspect-ratio:9/16;width:100%;max-width:260px;margin:0 auto}
+.ep-player video{width:100%;height:100%;object-fit:cover;display:block}
+.ep-len{position:absolute;right:10px;top:10px;background:rgba(17,17,17,.74);color:#fff;font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:999px;pointer-events:none;z-index:2}
+.ep-info{min-width:0}
+.ep-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px}
+.ep-no{font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--accent-dark);background:var(--accent-soft);padding:4px 10px;border-radius:999px}
+.ep-badge{font-size:12px;font-weight:700;color:var(--ink-soft);background:#F8F1EA;padding:4px 10px;border-radius:999px}
+.ep-badge.ep-age{color:var(--accent-dark);background:#FFF1EA}
+.ep-info h3{font-size:22px;line-height:1.35;margin:0 0 12px;letter-spacing:-.02em}
+.ep-comment{margin:0 0 12px;padding:13px 15px;background:var(--cream-2);border-radius:12px;font-size:14.5px;line-height:1.65;color:var(--ink)}
+.ep-comment em{display:block;font-style:normal;font-size:11.5px;font-weight:800;letter-spacing:.06em;color:var(--accent-dark);margin-bottom:4px}
+.ep-behind{margin:0 0 14px;font-size:13.5px;line-height:1.6;color:var(--ink-soft)}
+.ep-foot{margin:14px 0 0;font-size:12.5px;font-weight:600;color:var(--ink-faint)}
+@media (max-width:760px){
+  .episodes-sec{padding:26px 0 4px}
+  .ep-card{grid-template-columns:1fr;padding:18px;gap:18px}
+  .ep-player{max-width:240px}
+  .ep-info h3{font-size:19px}
+  .ep-comment{font-size:14px}
+}

@@ -24,8 +24,10 @@ website/
   assets/site.css          공용 디자인(따뜻한 베이지·주황 톤, 브랜드 헤더·푸터)
   images/                  대표 사진(900×1200 · 1200×1600)과 640px 축소본, og-*.jpg(1200×630)
   videos/brueder-lt1045.mp4  크레인 실사용 영상 (720×1280 H.264, 11초)
+  videos/episodes/         🎬 형제 에피소드 영상 (720×1280 H.264/AAC faststart, 10초)
+    flu-shot-episode.mp4   첫 에피소드 '둘째의 독감 주사 대소동' (images/flu-shot-episode-poster.jpg 포스터)
   sitemap.xml, robots.txt  검색엔진용
-  test_site.py             검증 297항목
+  test_site.py             검증 503항목
   site_shots.py, make_preview.py, approval_shots.py, check_doc.py   캡처·점검용(사이트 동작과 무관)
 ```
 
@@ -38,7 +40,7 @@ website/
 ```bash
 cd website && python3 build_site.py      # index.html, items/*.html, sitemap.xml 재생성
 python3 make_og.py                       # 공유 미리보기 이미지 재생성 (사진·문구 바꿨을 때)
-python3 test_site.py                     # 검증 (297/297 PASS 여야 함)
+python3 test_site.py                     # 검증 (503/503 PASS 여야 함)
 ```
 
 상품 하나에 들어가는 값:
@@ -69,6 +71,29 @@ python3 test_site.py                     # 검증 (297/297 PASS 여야 함)
 - **아직 공개하지 않을 후보**는 `ITEMS` 아래 `DRAFTS` 에 제목만 적어 둡니다(화면에는 나가지 않습니다).
 - **공정위 문구**(`DISCLOSURE`)는 메인 카드·개별 페이지 상단·하단·푸터에 자동으로 들어갑니다. **지우지 마세요.**
 
+### 🎬 형제 에피소드 추가하기
+
+아이가 말해준 하루 한 장면을 애니메이션으로 만들어 메인 `#episodes` 코너에 쌓습니다. 리뷰 카드와 별도로 세어집니다(필터·개수에 안 섞임).
+
+1. 영상을 `videos/episodes/<id>.mp4` 로 넣고 웹용으로 맞춥니다.
+   ```bash
+   ffmpeg -i 원본.mp4 -c:v libx264 -profile:v high -preset veryslow -crf 23 \
+     -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart videos/episodes/<id>.mp4
+   ```
+2. 대표 프레임을 포스터로 뽑습니다 → `images/<id>-poster.jpg` (720×1280).
+   ```bash
+   ffmpeg -ss 3.2 -i videos/episodes/<id>.mp4 -frames:v 1 -q:v 3 images/<id>-poster.jpg
+   ```
+3. `build_site.py` 의 `EPISODES` 에 한 건 추가 → `python3 build_site.py` → `python3 test_site.py` → 배포.
+   ```python
+   {"id": "flu-shot-episode", "no": "EP.01", "title": "둘째의 독감 주사 대소동",
+    "age": "4살 둘째", "duration": "10초", "posted": "2026.12",
+    "video": "videos/episodes/flu-shot-episode.mp4", "poster": "images/flu-shot-episode-poster.jpg",
+    "alt": "…", "comment": "아빠 코멘트", "behind": "만든 방식 한 줄", "tags": ["독감주사", …]}
+   ```
+
+영상은 자동재생하지 않고 `controls playsinline preload="metadata"` + 포스터로만 띄웁니다(모바일 데이터 절약).
+
 ## 2. 개별 리뷰 페이지 구성
 
 - 상단: `← 목록으로` · 홈/큐레이션/상품명 브레드크럼
@@ -92,9 +117,9 @@ git add -A && git commit -m "상품별 개별 리뷰 페이지 3개 + 메인 요
 git -c user.name=kkzon86-code -c user.email=kkzon86-code@users.noreply.github.com push origin main
 ```
 
-## 4. 동작 검증 결과 (2026-12-13)
+## 4. 동작 검증 결과 (2026-12-17)
 
-Chromium 실제 렌더링으로 **297개 항목**을 확인했습니다 (`test_site.py`, 297/297 PASS).
+Chromium 실제 렌더링으로 **503개 항목**을 확인했습니다 (`test_site.py`, 503/503 PASS).
 
 - 메인: 요약 카드 3개(사진·배지·가격·한줄평·태그), 카드 사진/제목 클릭 → 개별 페이지 이동(실제 클릭 확인),
   `리뷰 상세 보기 →` · `쿠팡 최저가 보기 ↗` 버튼, 제휴 링크 3개가 서로 다른 실제 `link.coupang.com` 주소
