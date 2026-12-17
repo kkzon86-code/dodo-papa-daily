@@ -3,7 +3,10 @@
 4살·7살 두 아들 아빠가 직접 사보고 다녀온 것만 골라 기록하는 육아템·장난감 큐레이션 사이트 **도도형제의 일상**입니다. (이전 이름 '도도아빠의 일상' → 2026-12-13 '도도형제의 일상'으로 변경)
 
 - 운영 주소: https://kkzon86-code.github.io/dodo-papa-daily/
-- 개별 리뷰 페이지
+- 개별 리뷰 페이지 (6개)
+  - 야야 밸런스 핸들카(블루) — https://kkzon86-code.github.io/dodo-papa-daily/items/yaya-balance-handle-car.html
+  - 미미월드 뽀로로 코딩컴퓨터 — https://kkzon86-code.github.io/dodo-papa-daily/items/pororo-coding-computer.html
+  - 레프리카 1:12 트레일러 RC — https://kkzon86-code.github.io/dodo-papa-daily/items/replica-heavy-truck-rc.html
   - 후이나 550HD RC 포크레인 — https://kkzon86-code.github.io/dodo-papa-daily/items/huina-550hd.html
   - 브루더 MAN 레미콘(BR02744) — https://kkzon86-code.github.io/dodo-papa-daily/items/bruder-man-mixer.html
   - 브루더 리페르 크레인(LTF 1045-4.1) — https://kkzon86-code.github.io/dodo-papa-daily/items/bruder-ltf1045.html
@@ -16,8 +19,9 @@
 website/
   build_site.py            ★ 내용 원본 — 상품 데이터(ITEMS) + 페이지 생성기
   make_og.py               공유 미리보기(OG) 이미지 1200×630 생성
-  index.html               (생성됨) 메인 목록 — 요약 카드 3개, 필터·연령·검색
+  index.html               (생성됨) 메인 목록 — 요약 카드 6개, 필터·연령·검색
   items/
+    yaya-balance-handle-car.html  (생성됨) 야야 밸런스 핸들카(블루) 리뷰
     huina-550hd.html       (생성됨) 후이나 550HD RC 포크레인 리뷰
     bruder-man-mixer.html  (생성됨) 브루더 MAN 레미콘 리뷰
     bruder-ltf1045.html    (생성됨) 브루더 리페르 크레인 리뷰
@@ -27,7 +31,7 @@ website/
   videos/episodes/         🎬 형제 에피소드 영상 (720×1280 H.264/AAC faststart, 10초)
     flu-shot-episode.mp4   첫 에피소드 '둘째의 독감 주사 대소동' (images/flu-shot-episode-poster.jpg 포스터)
   sitemap.xml, robots.txt  검색엔진용
-  test_site.py             검증 503항목
+  test_site.py             검증 697항목
   site_shots.py, make_preview.py, approval_shots.py, check_doc.py   캡처·점검용(사이트 동작과 무관)
 ```
 
@@ -40,7 +44,7 @@ website/
 ```bash
 cd website && python3 build_site.py      # index.html, items/*.html, sitemap.xml 재생성
 python3 make_og.py                       # 공유 미리보기 이미지 재생성 (사진·문구 바꿨을 때)
-python3 test_site.py                     # 검증 (503/503 PASS 여야 함)
+python3 test_site.py                     # 검증 (697/697 PASS 여야 함)
 ```
 
 상품 하나에 들어가는 값:
@@ -119,19 +123,21 @@ git -c user.name=kkzon86-code -c user.email=kkzon86-code@users.noreply.github.co
 
 ## 4. 동작 검증 결과 (2026-12-17)
 
-Chromium 실제 렌더링으로 **503개 항목**을 확인했습니다 (`test_site.py`, 503/503 PASS).
+Chromium 실제 렌더링으로 **697개 항목**을 확인했습니다 (`test_site.py`, 697/697 PASS).
 
-- 메인: 요약 카드 3개(사진·배지·가격·한줄평·태그), 카드 사진/제목 클릭 → 개별 페이지 이동(실제 클릭 확인),
-  `리뷰 상세 보기 →` · `쿠팡 최저가 보기 ↗` 버튼, 제휴 링크 3개가 서로 다른 실제 `link.coupang.com` 주소
-- 필터: 카테고리(전체 3 · 장난감 3, 나들이·육아템 자동 숨김), 연령(4살 3 · 7살 2 · 형제 같이 3), 검색 9종, 0건 빈 상태·초기화
-- 개별 페이지 3개: 제목·설명·canonical·OG·구조화 데이터, H1·가격·한줄평·스펙 6칸·본문, 상·하단 제휴 버튼(`target=_blank`, `rel="nofollow sponsored noopener noreferrer"`), 공정위 고지, 이전/다음 카드
+- 메인: 요약 카드 6개(사진·배지·가격·한줄평·태그), 카드 사진/제목 클릭 → 개별 페이지 이동(실제 클릭 확인),
+  `리뷰 상세 보기 →` · `쿠팡 최저가 보기 ↗` 버튼, 제휴 링크 6개가 서로 다른 실제 `link.coupang.com` 주소
+- 필터: 카테고리(전체 6 · 장난감 6, 나들이·육아템 자동 숨김), 연령(4살 6 · 7살 5 · 형제 같이 6), 검색 16종, 0건 빈 상태·초기화
+- 개별 페이지 6개: 제목·설명·canonical·OG·구조화 데이터, H1·가격·한줄평·스펙 6칸·본문, 상·하단 제휴 버튼(`target=_blank`, `rel="nofollow sponsored noopener noreferrer"`), 공정위 고지, 이전/다음 카드
 - 크레인 페이지: 사진↔영상 탭 전환·영상 로드(`controls playsinline preload=metadata`, poster)
 - 링크 점검: 4개 페이지의 내부 링크·이미지·영상·CSS 참조 80개 모두 실제 파일로 연결(404 없음)
 - 반응형: 데스크톱 3열 / 태블릿 2열 / 모바일 1열, 세 화면 모두 가로 스크롤 없음, 모바일 하단 고정 버튼이 본문을 가리지 않음
 - 콘솔 오류 0건, 외부 네트워크 요청 없음(사이트 자체는 완전 자립형)
 
-> 가격은 2026년 12월에 확인한 값입니다(포크레인 쿠팡 97,380원·와우쿠폰 78,380원, 레미콘 80,000~86,400원, 크레인 174,000원).
+> 가격은 2026년 12월에 확인한 값입니다(포크레인 쿠팡 97,380원·와우쿠폰 78,380원, 레미콘 80,000~86,400원, 크레인 174,000원, 야야 밸런스 핸들카 공식몰 61,500원·정가 95,000원).
 > 판매처 가격은 자주 바뀌니, 구매 전 링크에서 최종 금액을 확인해 주세요.
+
+> 야야 밸런스 핸들카는 쿠팡 파트너스 **간편 링크 만들기**로 '야야 밸런스 핸들카' 쿠팡 검색결과에 걸리는 단축 링크(`https://link.coupang.com/a/jyuLHujvoW`)를 썼습니다. 상품 상세 URL을 알게 되면 같은 방법으로 다시 뽑아 `url`만 교체하면 됩니다.
 
 ## 5. 다음 단계 아이디어
 
