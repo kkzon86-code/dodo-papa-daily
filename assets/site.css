@@ -695,3 +695,33 @@
 /* 새 섹션(#outings·#episodes)으로 이동할 때 고정 헤더에 가리지 않게 */
 @media (min-width:761px){#outings,#episodes{scroll-margin-top:96px}}
 @media (max-width:760px){#outings,#episodes{scroll-margin-top:190px}}
+
+/* ==== related-sec ("함께 많이 본 형제 장난감") · 공식 채널 ==== */
+.related-sec{margin:34px 0 0;padding-top:24px;border-top:1px solid var(--line)}
+.related-sec h2{font-size:17px;letter-spacing:-.03em;margin:0 0 4px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.related-sec h2 small{font-size:12px;font-weight:600;color:var(--ink-faint)}
+.related-sec .related-sub{margin:0 0 14px;font-size:12.5px;line-height:1.6;color:var(--ink-faint)}
+.related-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.related-card{display:flex;flex-direction:column;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .18s ease,box-shadow .22s ease,border-color .18s ease;min-width:0}
+.related-card:hover{transform:translateY(-2px);box-shadow:var(--shadow-md);border-color:#E7D3C1}
+.related-card img{width:100%;height:118px;object-fit:cover;display:block;background:var(--cream-2)}
+.related-card .rc-body{padding:10px 12px 12px;display:block}
+.related-card b{display:block;font-size:13.5px;line-height:1.4;letter-spacing:-.02em;color:var(--ink)}
+.related-card .rc-body span{display:block;margin-top:4px;font-size:11.5px;line-height:1.45;color:var(--ink-faint)}
+.related-nav{margin-top:14px}
+.related-nav .go{margin-top:0}
+.out-body .related-sec{margin-top:30px}
+@media (max-width:760px){
+  .related-grid{grid-template-columns:1fr}
+  .related-card{flex-direction:row;align-items:center}
+  .related-card img{width:84px;height:84px;flex:none}
+  .related-card .rc-body{padding:8px 12px}
+}
+.cta-hint{margin:10px 0 0;font-size:12.5px;line-height:1.65;color:#7A5A43;text-align:left}
+.cta-box .cta-hint{text-align:center}
+.cta-hint b{color:var(--accent-dark);font-weight:800}
+.channel-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.channel-link{display:inline-flex;align-items:center;gap:6px;padding:8px 13px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:12.5px;font-weight:800;color:var(--ink);text-decoration:none;box-shadow:var(--shadow-sm);transition:border-color .18s ease,color .18s ease}
+.channel-link:hover{border-color:var(--accent);color:var(--accent-dark)}
+.channel-link small{font-weight:600;color:var(--ink-faint);font-size:11.5px}
+footer.site .f-links a.f-ext::after{content:" ↗";font-size:10px;opacity:.7}
