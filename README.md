@@ -138,6 +138,7 @@ Chromium 실제 렌더링으로 **697개 항목**을 확인했습니다 (`test_s
 > 판매처 가격은 자주 바뀌니, 구매 전 링크에서 최종 금액을 확인해 주세요.
 
 > 야야 밸런스 핸들카는 2026-12-22 쿠팡 상품 상세 URL(`https://www.coupang.com/vp/products/8809194216?itemId=25660187659&vendorItemId=92649912696`)을 쿠팡 파트너스 **간편 링크 만들기**로 뽑은 상품 상세 직행 단축 링크(`https://link.coupang.com/a/jF5lYXMq9A`, `lptag=AF1718806`)로 교체했습니다. (2026-12-17~22 사용한 검색 결과 링크 `https://link.coupang.com/a/jyuLHujvoW`와 파트너스 태그 없는 앱 공유 링크 `https://link.coupang.com/a/jF4Pg9J15M`은 대체됨)
+> 뽀로로 코딩컴퓨터는 2026-12-22 주원 님이 폰 쿠팡 앱에서 보낸 공유 링크(`https://link.coupang.com/a/jF58tWFUvk`, `lptag=CFM24784750`)의 상품 상세 URL(`https://www.coupang.com/vp/products/7643635904?itemId=23786218947&vendorItemId=73447839194`)을 쿠팡 파트너스 **간편 링크 만들기**로 다시 뽑은 상품 상세 직행 단축 링크(`https://link.coupang.com/a/jF6fIwbXCC`, `lptag=AF1718806`)로 교체했습니다. (2026-12-15~22 사용한 `https://link.coupang.com/a/jvb8exob1M`은 대체됨)
 
 ## 5. 다음 단계 아이디어
 
