@@ -3,7 +3,8 @@
 4살·7살 두 아들 아빠가 직접 사보고 다녀온 것만 골라 기록하는 육아템·장난감 큐레이션 사이트 **도도형제의 일상**입니다. (이전 이름 '도도아빠의 일상' → 2026-12-13 '도도형제의 일상'으로 변경)
 
 - 운영 주소: https://kkzon86-code.github.io/dodo-papa-daily/
-- 개별 리뷰 페이지 (6개)
+- 개별 리뷰 페이지 (7개)
+  - 포켓몬 스핀어택 배틀 슈팅 팽이 세트 (피카츄·이브이) — https://kkzon86-code.github.io/dodo-papa-daily/items/pokemon-spin-attack.html
   - 야야 밸런스 핸들카(블루) — https://kkzon86-code.github.io/dodo-papa-daily/items/yaya-balance-handle-car.html
   - 미미월드 뽀로로 코딩컴퓨터 — https://kkzon86-code.github.io/dodo-papa-daily/items/pororo-coding-computer.html
   - 레프리카 1:12 트레일러 RC — https://kkzon86-code.github.io/dodo-papa-daily/items/replica-heavy-truck-rc.html
@@ -19,7 +20,7 @@
 website/
   build_site.py            ★ 내용 원본 — 상품 데이터(ITEMS) + 페이지 생성기
   make_og.py               공유 미리보기(OG) 이미지 1200×630 생성
-  index.html               (생성됨) 메인 목록 — 요약 카드 6개, 필터·연령·검색
+  index.html               (생성됨) 메인 목록 — 요약 카드 7개, 필터·연령·검색
   items/
     yaya-balance-handle-car.html  (생성됨) 야야 밸런스 핸들카(블루) 리뷰
     huina-550hd.html       (생성됨) 후이나 550HD RC 포크레인 리뷰
@@ -125,10 +126,10 @@ git -c user.name=kkzon86-code -c user.email=kkzon86-code@users.noreply.github.co
 
 Chromium 실제 렌더링으로 **697개 항목**을 확인했습니다 (`test_site.py`, 697/697 PASS).
 
-- 메인: 요약 카드 6개(사진·배지·가격·한줄평·태그), 카드 사진/제목 클릭 → 개별 페이지 이동(실제 클릭 확인),
-  `리뷰 상세 보기 →` · `쿠팡 최저가 보기 ↗` 버튼, 제휴 링크 6개가 서로 다른 실제 `link.coupang.com` 주소
-- 필터: 카테고리(전체 6 · 장난감 6, 나들이·육아템 자동 숨김), 연령(4살 6 · 7살 5 · 형제 같이 6), 검색 16종, 0건 빈 상태·초기화
-- 개별 페이지 6개: 제목·설명·canonical·OG·구조화 데이터, H1·가격·한줄평·스펙 6칸·본문, 상·하단 제휴 버튼(`target=_blank`, `rel="nofollow sponsored noopener noreferrer"`), 공정위 고지, 이전/다음 카드
+- 메인: 요약 카드 7개(사진·배지·가격·한줄평·태그), 카드 사진/제목 클릭 → 개별 페이지 이동(실제 클릭 확인),
+  `리뷰 상세 보기 →` · `쿠팡 최저가 보기 ↗` 버튼, 제휴 링크 7개가 서로 다른 실제 `link.coupang.com` 주소
+- 필터: 카테고리(전체 7 · 장난감 7, 나들이·육아템 자동 숨김), 연령(4살 7 · 7살 6 · 형제 같이 7), 검색 16종, 0건 빈 상태·초기화
+- 개별 페이지 7개: 제목·설명·canonical·OG·구조화 데이터, H1·가격·한줄평·스펙 6칸·본문, 상·하단 제휴 버튼(`target=_blank`, `rel="nofollow sponsored noopener noreferrer"`), 공정위 고지, 이전/다음 카드
 - 크레인 페이지: 사진↔영상 탭 전환·영상 로드(`controls playsinline preload=metadata`, poster)
 - 링크 점검: 4개 페이지의 내부 링크·이미지·영상·CSS 참조 80개 모두 실제 파일로 연결(404 없음)
 - 반응형: 데스크톱 3열 / 태블릿 2열 / 모바일 1열, 세 화면 모두 가로 스크롤 없음, 모바일 하단 고정 버튼이 본문을 가리지 않음
@@ -139,6 +140,8 @@ Chromium 실제 렌더링으로 **697개 항목**을 확인했습니다 (`test_s
 
 > 야야 밸런스 핸들카는 2026-12-22 쿠팡 상품 상세 URL(`https://www.coupang.com/vp/products/8809194216?itemId=25660187659&vendorItemId=92649912696`)을 쿠팡 파트너스 **간편 링크 만들기**로 뽑은 상품 상세 직행 단축 링크(`https://link.coupang.com/a/jF5lYXMq9A`, `lptag=AF1718806`)로 교체했습니다. (2026-12-17~22 사용한 검색 결과 링크 `https://link.coupang.com/a/jyuLHujvoW`와 파트너스 태그 없는 앱 공유 링크 `https://link.coupang.com/a/jF4Pg9J15M`은 대체됨)
 > 뽀로로 코딩컴퓨터는 2026-12-22 주원 님이 폰 쿠팡 앱에서 보낸 공유 링크(`https://link.coupang.com/a/jF58tWFUvk`, `lptag=CFM24784750`)의 상품 상세 URL(`https://www.coupang.com/vp/products/7643635904?itemId=23786218947&vendorItemId=73447839194`)을 쿠팡 파트너스 **간편 링크 만들기**로 다시 뽑은 상품 상세 직행 단축 링크(`https://link.coupang.com/a/jF6fIwbXCC`, `lptag=AF1718806`)로 교체했습니다. (2026-12-15~22 사용한 `https://link.coupang.com/a/jvb8exob1M`은 대체됨)
+
+> 포켓몬 스핀어택(피카츄·이브이 배틀 슈팅 팽이 세트)은 2026-12-23 추가한 7번째 리뷰입니다. `partners.coupang.com` 내부 상품 검색이 0건으로 막혀 **간편 링크 만들기**로 쿠팡 검색 결과 URL(`https://www.coupang.com/np/search?q=포켓몬 스핀어택`)의 파트너스 링크(`https://link.coupang.com/a/jIpy5KSyEC`, `lptag=AF1718806`)를 발급해 걸어 두었습니다. 폰 쿠팡 앱의 상품 공유 링크를 받으면 상품 상세 직행 링크로 바꿔 끼웁니다.
 
 ## 5. 다음 단계 아이디어
 
