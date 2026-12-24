@@ -3,7 +3,8 @@
 4살·7살 두 아들 아빠가 직접 사보고 다녀온 것만 골라 기록하는 육아템·장난감 큐레이션 사이트 **도도형제의 일상**입니다. (이전 이름 '도도아빠의 일상' → 2026-12-13 '도도형제의 일상'으로 변경)
 
 - 운영 주소: https://kkzon86-code.github.io/dodo-papa-daily/
-- 개별 리뷰 페이지 (8개)
+- 개별 리뷰 페이지 (9개)
+  - 레고 듀플로 10474 나의 첫 자동차 — https://kkzon86-code.github.io/dodo-papa-daily/items/lego-duplo-10474.html
   - 베이블레이드 X BX-34 코발트 드래군 2-60C (스타터) — https://kkzon86-code.github.io/dodo-papa-daily/items/beyblade-x-bx34.html
   - 포켓몬 스핀어택 배틀 슈팅 팽이 세트 (피카츄·이브이) — https://kkzon86-code.github.io/dodo-papa-daily/items/pokemon-spin-attack.html
   - 야야 밸런스 핸들카(블루) — https://kkzon86-code.github.io/dodo-papa-daily/items/yaya-balance-handle-car.html
@@ -21,7 +22,7 @@
 website/
   build_site.py            ★ 내용 원본 — 상품 데이터(ITEMS) + 페이지 생성기
   make_og.py               공유 미리보기(OG) 이미지 1200×630 생성
-  index.html               (생성됨) 메인 목록 — 요약 카드 8개, 필터·연령·검색
+  index.html               (생성됨) 메인 목록 — 요약 카드 9개, 필터·연령·검색
   items/
     yaya-balance-handle-car.html  (생성됨) 야야 밸런스 핸들카(블루) 리뷰
     huina-550hd.html       (생성됨) 후이나 550HD RC 포크레인 리뷰
@@ -145,6 +146,8 @@ Chromium 실제 렌더링으로 **697개 항목**을 확인했습니다 (`test_s
 > 포켓몬 스핀어택(피카츄·이브이 배틀 슈팅 팽이 세트)은 2026-12-23 추가한 7번째 리뷰입니다. `partners.coupang.com` 내부 상품 검색이 0건으로 막혀 **간편 링크 만들기**로 쿠팡 검색 결과 URL(`https://www.coupang.com/np/search?q=포켓몬 스핀어택`)의 파트너스 링크(`https://link.coupang.com/a/jIpy5KSyEC`, `lptag=AF1718806`)를 발급해 걸어 두었습니다. 2026-12-23 주원 님이 폰 쿠팡 앱에서 보낸 상품 공유 링크(`https://link.coupang.com/a/jIrhIyQbx6`, `lptag=CFM24784750`)의 상품 상세 URL(`https://www.coupang.com/vp/products/7490993749?itemId=27309763880&vendorItemId=95149679561`)을 **간편 링크 만들기**에 넣었지만, 쿠팡 파트너스가 “해당 상품은 법적으로 또는 판매자의 요청에 따라 파트너스 링크 생성이 제한된 상품입니다.”라고 거절해 상품 상세 직행 링크를 만들지 못했습니다. 같은 상품의 다른 옵션(`itemId=19585843311`)과 단품 피카츄(`products/7230330852`)도 같은 거절이었습니다. 두 번째 공유 링크(`https://link.coupang.com/a/jIsgip673I`, `lptag=CFM24784750`)도 같은 상품(`products/7490993749`)의 또 다른 옵션(`itemId=28195276769&vendorItemId=95149679564`)이어서 같은 거절이었고, 상품 ID만 넣은 주소도 마찬가지였습니다. 그래서 검색 결과 링크와 ‘검색 결과로 연결’ 안내 문구를 그대로 유지합니다.
 
 > 베이블레이드 X BX-34 코발트 드래군 2-60C(스타터)는 2026-12-25 크리스마스 아침 추가한 8번째 리뷰입니다. 7살 형아가 선물로 받은 사진 4장과 7초 실사용 영상(720×1280, 1.76MB)을 넣었고, 박스 표기(左回転·6才以上·TAKARA TOMY) 기준으로 정리했습니다. 가격은 국내 정가 30,500원(영실업, 2024-09-25 발매) 대비 2026.12 확인 기준 쿠팡 22,680원·옥션 22,870원·가격비교 22,880~22,910원이었고, 롯데ON 38,600~39,600원·G마켓 글로벌매점 58,390원처럼 정가보다 비싼 곳도 있었습니다. `partners.coupang.com` 내부 상품 검색은 이번에도 0건이라 **간편 링크 만들기**로 쿠팡 검색 결과 URL(`https://www.coupang.com/np/search?q=베이블레이드X BX-34 코발트 드래군`)의 파트너스 링크(`https://link.coupang.com/a/jKQPtnpzj2`, `lptag=AF1718806`, 쿠키 `trac_lptag=AF1718806` 확인)를 발급해 걸어 두었습니다. 주원 님이 폰 쿠팡 앱에서 상품 공유 링크를 보내 주시면 상품 상세 직행 링크로 교체할 수 있습니다.
+
+> 레고 듀플로 10474 나의 첫 자동차(LEGO DUPLO My First Creative Vehicles)는 2026-12-25 크리스마스 아침 추가한 9번째 리뷰입니다. 4살 둘째가 은색 캔디케인 선물 상자를 안고 웃는 사진(1200×1600·640×853, 모자이크 없음), 박스 뒷면 사진, 9.9초 실사용 영상(720×1280 H.264/AAC faststart, 2.77MB, 포스터 7.5초 지점)을 넣었습니다. 거실 크리스마스 트리 사진은 8번째 리뷰의 `images/beyblade-x-bx34-gift.jpg`와 같은 사진임을 확인해 그대로 재사용했습니다. 공식 제품명은 레고 듀플로 10474 나의 첫 자동차, 부품 42개·바퀴 베이스 3개, 대상 연령 1½세 이상(만 18개월 이상), 국내 정가 29,900원(2026.01 출시)입니다. 2026.12 확인 기준 쿠팡 23,920원(로켓배송·가격 추적 기준), G마켓 레고공식 26,020원, SSF SHOP 24,200원(쿠폰가·배송비 별도), 마켓컬리 25,415원(쿠폰가), 에누리 최저가 24,610원이었습니다. `partners.coupang.com` 내부 상품 검색은 이번에도 0건이라 **간편 링크 만들기**로 쿠팡 검색 결과 URL(`https://www.coupang.com/np/search?q=레고 듀플로 10474`)의 파트너스 링크(`https://link.coupang.com/a/jKUoOkHR6W`, 쿠키 `trac_lptag=AF1718806` 확인)를 발급해 걸어 두었습니다. 영상에는 4살 둘째만 나와 ‘4살 추천’ 배지만 달았고, 7살 형아와 함께 노는 장면이 없어 ‘형제 같이’ 배지는 붙이지 않았습니다.
 
 ## 5. 다음 단계 아이디어
 
